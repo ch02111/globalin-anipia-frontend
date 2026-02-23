@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  /* 🟣 Brand */
+
+  --color-primary-hover: #7c3aed;
+  --color-primary-light: #ede9fe;
+
+  /* 메인 칼라 */
+  --color-primary: #8b5cf6;
+  /*카드들 색깔*/
+  --color-card-bg: #ede9fe;
+  /* 배경색 */
+  --color-background: #ffffff;
+  /* 메인 그림자 */
+  --color-shadow: rgba(124, 58, 237, 0.25);
+  /* 텍스트 ㅋ칼라 */
+  --color-text-main: #1e293b;
+  /* 카드 등 여러 바깥 선 색갈 */
+  --color-layout-border: #7c3aed;
+
+  --color-input-bg: #ffffff;
+  --color-input-border: #c4b5fd;
+  /* primary 연한 보라 */
+  --color-input-text: var(--color-text-main);
+  --color-input-placeholder: var(--color-text-muted);
+  --color-input-border-focus: var(--color-primary);
+  --color-input-ring: rgba(139, 92, 246, 0.35);
+
+  /* ✍️ Typography */
+  --color-text-sub: #64748b;
+  --color-text-muted: #94a3b8;
+  --color-text-invert: #ffffff;
+
+  /* 🖼️ UI Elements */
+  /* 이름을 layout-border로 변경 */
+
+  /* 🚦 Status */
+  --color-danger: #ef4444;
+  --color-success: #10b981;
+}
+
+/* Base Styles */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  /* border: 1px solid transparent; */
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  /* background-color: #1a1a1a; */
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a:hover {
+    color: #747bff;
+  }
+
+  /*button {
+    background-color: #f9f9f9;
+  }*/
+}
